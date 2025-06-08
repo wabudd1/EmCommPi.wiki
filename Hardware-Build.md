@@ -15,3 +15,5 @@ TODO:  Written instructions & Pictures
 11. Insert SD card with Pi OS
 12. ???
 13. Profit!
+
+TODO: Custom case, custom board?
