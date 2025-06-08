@@ -10,7 +10,7 @@ TODO:  Step-by-step instructions to get Pi OS Lite running, how to connect to it
 ### Installation
 
 ```bash
-`sudo apt install gpsd gpsd-clients`
+sudo apt install gpsd gpsd-clients
 ```
 
 ### Configuration
