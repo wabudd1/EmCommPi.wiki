@@ -8,7 +8,10 @@ TODO:  Step-by-step instructions to get Pi OS Lite running, how to connect to it
 ## GPSd
 
 ### Installation
-1. `sudo apt install gpsd gpsd-clients`
+
+```bash
+`sudo apt install gpsd gpsd-clients`
+```
 
 ### Configuration
 2. TODO:  Disable USB-auto and hard-code the GPS device file
