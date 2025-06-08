@@ -1,0 +1,1 @@
+TODO:  Step-by-step instructions to get Pi OS Lite running, how to connect to it, install the relevant software, and configuration.
