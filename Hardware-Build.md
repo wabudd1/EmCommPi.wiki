@@ -1,5 +1,8 @@
 TODO:  Written instructions & Pictures
 
+
+# Build Steps
+
 1. When using the recommended stamped-steel case, ensure that you attach the 4x brass standoffs to the Pi before inserting it into the case
 2. Attach cooling unit and fan cable
 3. Attach RTC battery and affix to lid (wires should be long enough to set the lid upside-down next to the case)
